@@ -147,7 +147,7 @@ user_level=response["level"];
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Image.network(
-                      'https://xqrkwvakkvihaeujnuvh.supabase.co/storage/v1/object/public/userphoto/manageon2.png',
+                      'https://desuoranpsjltjthfosv.supabase.co/storage/v1/object/public/icons/Icon-maskable-512.png',
                       width: 300,
                     ),
                     const SizedBox(height: 50),
