@@ -148,7 +148,7 @@ user_level=response["level"];
                   children: [
                     Image.network(
                       'https://desuoranpsjltjthfosv.supabase.co/storage/v1/object/public/icons/Icon-maskable-512.png',
-                      width: 300,
+                      width: 150,
                     ),
                     const SizedBox(height: 50),
                     TextFormField(
