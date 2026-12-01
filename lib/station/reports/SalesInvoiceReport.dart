@@ -15,7 +15,7 @@ class SalesInvoiceReportScreen extends StatefulWidget {
 class _SalesInvoiceReportScreenState extends State<SalesInvoiceReportScreen> {
   final supabase = Supabase.instance.client;
 
-  DateTime fromDate = DateTime(2025, 12, 1);
+  DateTime fromDate = DateTime(2026, 11, 1);
   DateTime toDate = DateTime.now();
   String? selectedCrop;
   String? selectedClass;

@@ -15,7 +15,7 @@ class CollectionsReportScreen extends StatefulWidget {
 class _CollectionsReportScreenState extends State<CollectionsReportScreen> {
   final supabase = Supabase.instance.client;
 
-  DateTime fromDate = DateTime(2025, 1, 1);
+  DateTime fromDate = DateTime(2026,11, 1);
   DateTime toDate = DateTime.now();
   String? selectedCustomer;
 

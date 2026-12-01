@@ -15,7 +15,7 @@ class RawReportScreen extends StatefulWidget {
 class _RawReportScreenState extends State<RawReportScreen> {
   final supabase = Supabase.instance.client;
 
-  DateTime fromDate = DateTime(2025, 12, 1);
+  DateTime fromDate = DateTime(2026, 11, 1);
   DateTime toDate = DateTime.now();
   String? selectedCrop;
 
