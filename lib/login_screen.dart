@@ -94,7 +94,8 @@ user_level=response["level"];
            user_level==14?ReportsDashboardScreen():
           user_level==15? FinanceScreen():
           user_level==16? LogesticReportsDashboardScreen():
-          user_level==17? SalesReportsDashboardScreen():HomeScreen()
+          user_level==17? SalesReportsDashboardScreen():
+          user_level==18? ReportsDashboardScreenPlanning():HomeScreen()
              ),
           );
         }
