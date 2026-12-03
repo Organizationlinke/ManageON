@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:manageon/station/Finance/Shipping.dart';
+import 'package:manageon/station/Operation/faults_main_reason_report.dart';
 
 // استيراد الشاشات الخاصة بك كما في الكود الأصلي
 import 'package:manageon/station/reports/ColdStorReport.dart';
@@ -38,6 +39,8 @@ class ReportsDashboardScreen extends StatelessWidget {
           'test', Colors.indigo),
       _ReportItem('تقرير المبيعات مع التكاليف', Icons.query_stats_rounded,
           'SalesInvoicewithCosts', Colors.indigo),
+      _ReportItem('تقرير التوقفات والاعطال', Icons.query_stats_rounded,
+          'FaultsMainReasonReportPage', Colors.indigo),
       // _ReportItem('تقرير المشحون', Icons.local_shipping_rounded, 'shipped', Colors.indigo),
       //   _ReportItem('تقرير نتيجة الاعمال', Icons.analytics, 'operation', Colors.indigo),
       //  _ReportItem('تقرير التخطيط', Icons.analytics, 'Planning', Colors.indigo),
@@ -159,6 +162,8 @@ class ReportsDashboardScreen extends StatelessWidget {
         break;
       case 'SalesInvoicewithCosts':
         screen = SalesInvoicewithCosts();
+        case 'FaultsMainReasonReportPage':
+        screen = FaultsMainReasonReportPage();
         break;
       default:
         return;
