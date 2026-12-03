@@ -39,7 +39,7 @@ class ReportsDashboardScreen extends StatelessWidget {
           'test', Colors.indigo),
       _ReportItem('تقرير المبيعات مع التكاليف', Icons.query_stats_rounded,
           'SalesInvoicewithCosts', Colors.indigo),
-      _ReportItem('تقرير التوقفات والاعطال', Icons.query_stats_rounded,
+      _ReportItem('تقرير التوقفات والاعطال', Icons.precision_manufacturing,
           'FaultsMainReasonReportPage', Colors.indigo),
       // _ReportItem('تقرير المشحون', Icons.local_shipping_rounded, 'shipped', Colors.indigo),
       //   _ReportItem('تقرير نتيجة الاعمال', Icons.analytics, 'operation', Colors.indigo),
