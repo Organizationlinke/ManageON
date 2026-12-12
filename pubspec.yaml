@@ -41,7 +41,8 @@ dependencies:
   flutter_dotenv: ^5.2.1
   shared_preferences: ^2.5.2
   image_picker: ^1.1.2
-  http: ^0.13.6
+  http: ^1.2.2
+  # http: ^0.13.6
   file_picker: ^9.0.2
   excel: ^4.0.2
   # intl: ^0.18.1
@@ -64,6 +65,7 @@ dependencies:
   google_fonts: ^4.0.4
   pdf: ^3.10.8
   printing: ^5.11.1
+  
 
 
 dev_dependencies:

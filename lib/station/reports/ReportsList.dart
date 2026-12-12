@@ -1,13 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:manageon/station/Finance/Shipping.dart';
 import 'package:manageon/station/Operation/faults_main_reason_report.dart';
+import 'package:manageon/station/Planning/MainPlanning.dart';
 
 // استيراد الشاشات الخاصة بك كما في الكود الأصلي
 import 'package:manageon/station/reports/ColdStorReport.dart';
 import 'package:manageon/station/reports/CollectionsReportScreen.dart';
 import 'package:manageon/station/reports/FarzaReport.dart';
 import 'package:manageon/station/reports/PackingListReport.dart';
-import 'package:manageon/station/reports/PlanningReport.dart';
+import 'package:manageon/station/Planning/PlanningReport.dart';
 import 'package:manageon/station/reports/ProductionReport.dart';
 import 'package:manageon/station/reports/RawReport.dart';
 import 'package:manageon/station/reports/SalesInvoiceReport.dart';
@@ -33,8 +34,7 @@ class ReportsDashboardScreen extends StatelessWidget {
           Colors.indigo),
       _ReportItem('تقرير نتيجة الاعمال', Icons.assessment_rounded, 'operation',
           Colors.indigo),
-      _ReportItem(
-          'تقرير التخطيط', Icons.event_note_rounded, 'Planning', Colors.indigo),
+    
       _ReportItem('تقرير التحصيلات', Icons.account_balance_wallet_rounded,
           'test', Colors.indigo),
       _ReportItem('تقرير المبيعات مع التكاليف', Icons.query_stats_rounded,
@@ -162,6 +162,7 @@ class ReportsDashboardScreen extends StatelessWidget {
         break;
       case 'SalesInvoicewithCosts':
         screen = SalesInvoicewithCosts();
+         break;
         case 'FaultsMainReasonReportPage':
         screen = FaultsMainReasonReportPage();
         break;
@@ -193,18 +194,11 @@ class ReportsDashboardScreenPlanning extends StatelessWidget {
       _ReportItem('تقرير المشحون', Icons.local_shipping_rounded, 'shipped',
           Colors.indigo),
       // _ReportItem('تقرير نتيجة الاعمال', Icons.assessment_rounded, 'operation',
-      //     Colors.indigo),
+      //     Colors.indigo),'FaultsMainReasonReportPage'
       _ReportItem(
           'تقرير التخطيط', Icons.event_note_rounded, 'Planning', Colors.indigo),
-      // _ReportItem('تقرير التحصيلات', Icons.account_balance_wallet_rounded,
-      //     'test', Colors.indigo),
-      // _ReportItem('تقرير المبيعات مع التكاليف', Icons.query_stats_rounded,
-      //     'SalesInvoicewithCosts', Colors.indigo),
-      // _ReportItem('تقرير المشحون', Icons.local_shipping_rounded, 'shipped', Colors.indigo),
-      //   _ReportItem('تقرير نتيجة الاعمال', Icons.analytics, 'operation', Colors.indigo),
-      //  _ReportItem('تقرير التخطيط', Icons.analytics, 'Planning', Colors.indigo),
-      //   _ReportItem('تقرير التحصيلات', Icons.analytics, 'test', Colors.indigo),
-      //    _ReportItem('تقرير المبيعات مع التكاليف', Icons.analytics, 'SalesInvoicewithCosts', Colors.indigo),
+      _ReportItem('تقرير التوقفات والاعطال', Icons.precision_manufacturing,
+          'FaultsMainReasonReportPage', Colors.indigo),
     ];
 
     double screenWidth = MediaQuery.of(context).size.width;
@@ -314,13 +308,10 @@ class ReportsDashboardScreenPlanning extends StatelessWidget {
         screen = CropReportScreen();
         break;
       case 'Planning':
-        screen = PlanninReportScreen();
+        screen = PlaningDashboardScreen();
         break;
-      case 'test':
-        screen = CollectionsReportScreen();
-        break;
-      case 'SalesInvoicewithCosts':
-        screen = SalesInvoicewithCosts();
+      case 'FaultsMainReasonReportPage':
+        screen = FaultsMainReasonReportPage();
         break;
       default:
         return;
